@@ -1,0 +1,12 @@
+// start the server & listen is port number
+
+const app = require("./src/app");
+const connectDB = require("./src/db/db");
+
+
+connectDB() // connect to the database
+
+app.listen(3000, () => {
+    console.log("Server is running on port 3000");
+});
+
